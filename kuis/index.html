@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kuis Gaya Belajar | BelajarPas</title>
+  <meta name="description" content="Kuis 8 pertanyaan untuk tahu gaya belajarmu: visual, auditori, atau kinestetik, plus tips yang bisa langsung dicoba.">
+  <meta name="theme-color" content="#FFF6EB">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/quiz.css">
+  <script src="../assets/track.js" defer></script>
+  <script src="../assets/quiz.js" defer></script>
+</head>
+<body>
+  <header class="wrap site-header">
+    <a class="wordmark" href="../">BelajarPas<span class="dot" aria-hidden="true"></span></a>
+    <nav class="header-nav" aria-label="Navigasi utama">
+      <a class="nav-link" href="../">Kembali ke beranda</a>
+    </nav>
+  </header>
+
+  <main class="quiz-main" id="quiz-root">
+    <section class="screen" id="screen-intro" aria-labelledby="intro-title">
+      <p class="kicker">Kuis Gaya Belajar</p>
+      <h1 id="intro-title" class="quiz-title">Yuk, kenalan sama cara belajarmu</h1>
+      <p class="quiz-intro-copy">Ada 8 pertanyaan santai tentang kebiasaan belajarmu. Pilih jawaban yang paling nyaman, nggak ada jawaban benar atau salah. Sebelum hasil muncul, kamu akan diminta isi nama dan email.</p>
+      <p><button type="button" class="btn btn-primary" id="btn-start">Mulai kuis</button></p>
+      <p class="hero-note">Sebentar kok, sekitar 3 menit.</p>
+    </section>
+
+    <section class="screen" id="screen-quiz" aria-labelledby="q-text" hidden>
+      <div class="quiz-progress">
+        <p id="progress-text" aria-live="polite">Pertanyaan 1 dari 8</p>
+        <div class="bar" aria-hidden="true"><span class="bar-fill" id="bar-fill" style="width:12.5%"></span></div>
+      </div>
+      <h1 id="q-text" class="q-text" tabindex="-1"></h1>
+      <div class="options" id="options"></div>
+      <button type="button" class="quiz-back" id="btn-back" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg>
+        Kembali
+      </button>
+    </section>
+
+    <section class="screen" id="screen-form" aria-labelledby="form-title" hidden>
+      <p class="kicker">Tinggal satu langkah</p>
+      <h1 id="form-title" class="quiz-title" tabindex="-1">Hasilmu sebentar lagi</h1>
+      <p class="quiz-intro-copy">Isi nama dan email, terus hasil kuisnya langsung muncul.</p>
+      <form id="lead-form" novalidate>
+        <div class="field">
+          <label for="input-nama">Nama</label>
+          <input type="text" id="input-nama" name="nama" autocomplete="name" required aria-describedby="error-nama">
+          <p class="field-error" id="error-nama" hidden></p>
+        </div>
+        <div class="field">
+          <label for="input-email">Email</label>
+          <input type="email" id="input-email" name="email" autocomplete="email" inputmode="email" required aria-describedby="error-email">
+          <p class="field-error" id="error-email" hidden></p>
+        </div>
+        <p class="form-note">Ini versi demo, jadi nama dan email cuma dipakai untuk menampilkan hasil dan nggak disimpan di mana pun.</p>
+        <button type="submit" class="btn btn-primary">Lihat hasil kuis</button>
+        <button type="button" class="quiz-back" id="btn-back-form">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg>
+          Periksa jawaban lagi
+        </button>
+      </form>
+    </section>
+
+    <section class="screen" id="screen-loading" aria-live="polite" hidden>
+      <div class="loading-box">
+        <div class="loading-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+        <p>Lagi ngitung hasil kamu…</p>
+      </div>
+    </section>
+
+    <section class="screen" id="screen-result" aria-labelledby="result-name" hidden>
+      <p class="kicker">Hasil kuis kamu</p>
+      <div class="result-badge">
+        <span class="chip-icon" id="result-icon" aria-hidden="true"></span>
+        <div>
+          <p>Gaya belajarmu</p>
+          <h2 id="result-name" tabindex="-1">Visual</h2>
+        </div>
+      </div>
+      <p class="result-desc" id="result-desc"></p>
+      <div class="tie-note" id="tie-note" hidden>
+        <strong>Hasilmu campuran.</strong> <span id="tie-text"></span>
+      </div>
+      <h3 class="tips-title">Tips yang bisa kamu coba</h3>
+      <ul class="tips-list" id="tips-list"></ul>
+      <h3 class="score-title">Skor per gaya</h3>
+      <div id="score-bars">
+        <div class="score-row score-visual">
+          <span class="score-name">Visual</span>
+          <div class="bar" aria-hidden="true"><span class="bar-fill" id="bar-visual" style="width:0%"></span></div>
+          <span class="score-count" id="count-visual">0</span>
+        </div>
+        <div class="score-row score-auditori">
+          <span class="score-name">Auditori</span>
+          <div class="bar" aria-hidden="true"><span class="bar-fill" id="bar-auditori" style="width:0%"></span></div>
+          <span class="score-count" id="count-auditori">0</span>
+        </div>
+        <div class="score-row score-kinestetik">
+          <span class="score-name">Kinestetik</span>
+          <div class="bar" aria-hidden="true"><span class="bar-fill" id="bar-kinestetik" style="width:0%"></span></div>
+          <span class="score-count" id="count-kinestetik">0</span>
+        </div>
+      </div>
+      <div class="result-actions">
+        <button type="button" class="btn btn-secondary" id="btn-restart">Ulangi kuis</button>
+        <button type="button" class="btn btn-primary" id="btn-copy">Salin hasil</button>
+      </div>
+      <p class="copy-feedback" id="copy-feedback" role="status"></p>
+      <p class="result-home"><a href="../">Kembali ke beranda</a></p>
+    </section>
+  </main>
+
+  <footer class="wrap site-footer">
+    <p>BelajarPas adalah produk fiktif untuk tugas praktik. Isian nama dan email tidak disimpan.</p>
+  </footer>
+</body>
+</html>
