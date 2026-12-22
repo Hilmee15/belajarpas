@@ -1,21 +1,22 @@
 :root {
-  --paper: #FFF6EB;
-  --surface: #FFFDF8;
-  --ink: #38271E;
-  --ink-soft: #6E5647;
-  --line: rgba(56, 39, 30, 0.18);
-  --accent: #C2410C;
-  --accent-deep: #9A3412;
-  --leaf: #14614B;
-  --tint-accent: #FBE3CE;
-  --tint-leaf: #E2EFE5;
-  --tint-ink: #F0E4D7;
+  --paper: #E9F2FB;
+  --surface: #FAFCFE;
+  --ink: #101D49;
+  --ink-soft: #3E5170;
+  --line: rgba(16, 29, 73, 0.18);
+  --accent: #101D49;
+  --accent-deep: #1F4E7A;
+  --lemon: #F7EB4F;
+  --glacier: #82B0DB;
+  --tint-lemon: #FCF6D5;
+  --tint-glacier: #DCEAF7;
+  --tint-ink: #E3E8F2;
   --radius-sm: 12px;
   --radius: 16px;
   --radius-lg: 22px;
   --font-display: "Baloo 2", "Arial Rounded MT Bold", ui-rounded, "Segoe UI", sans-serif;
   --font-body: "Plus Jakarta Sans", "Segoe UI", sans-serif;
-  --shadow-sticker: 5px 6px 0 rgba(56, 39, 30, 0.14);
+  --shadow-sticker: 5px 6px 0 rgba(16, 29, 73, 0.14);
 }
 
 * { box-sizing: border-box; }
@@ -58,6 +59,8 @@ button:disabled, a[aria-disabled="true"] { cursor: not-allowed; }
 
 img, svg { max-width: 100%; }
 
+a { color: var(--accent-deep); }
+
 .wrap {
   width: min(1080px, 100% - 2.5rem);
   margin-inline: auto;
@@ -84,7 +87,7 @@ img, svg { max-width: 100%; }
 .wordmark .dot {
   width: 0.5rem;
   height: 0.5rem;
-  background: var(--accent);
+  background: var(--lemon);
   border-radius: 3px;
   transform: rotate(14deg);
   align-self: center;
@@ -193,8 +196,8 @@ img, svg { max-width: 100%; }
   place-items: center;
 }
 .chip-icon svg { width: 26px; height: 26px; }
-.icon-visual { background: var(--tint-accent); color: var(--accent-deep); }
-.icon-auditori { background: var(--tint-leaf); color: var(--leaf); }
+.icon-visual { background: var(--tint-lemon); color: var(--ink); }
+.icon-auditori { background: var(--tint-glacier); color: var(--accent-deep); }
 .icon-kinestetik { background: var(--tint-ink); color: var(--ink); }
 .chip-body strong { display: block; font-family: var(--font-display); font-size: 1.08rem; }
 .chip-body span { color: var(--ink-soft); font-size: 0.92rem; }
@@ -210,7 +213,7 @@ img, svg { max-width: 100%; }
 
 /* Benefits: one main + two smaller, deliberately unequal */
 .benefit-main {
-  background: var(--tint-accent);
+  background: var(--tint-lemon);
   border: 2px solid var(--ink);
   border-radius: var(--radius-lg);
   padding: 1.6rem 1.8rem;
@@ -264,9 +267,9 @@ img, svg { max-width: 100%; }
   display: inline-block;
   margin-top: 0.5rem;
   font-size: 0.88rem;
-  background: var(--tint-leaf);
-  border: 1.5px solid var(--leaf);
-  color: var(--leaf);
+  background: var(--lemon);
+  border: 1.5px solid var(--ink);
+  color: var(--ink);
   border-radius: 10px;
   padding: 0.15rem 0.6rem;
   font-weight: 600;
@@ -274,7 +277,7 @@ img, svg { max-width: 100%; }
 
 /* CTA band */
 .cta-band {
-  background: var(--tint-accent);
+  background: var(--lemon);
   border-block: 2px solid var(--ink);
   padding: 3.4rem 0;
 }

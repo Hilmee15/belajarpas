@@ -37,14 +37,14 @@
 .bar {
   height: 10px;
   background: var(--tint-ink);
-  border: 1.5px solid var(--line);
+  border: 1.5px solid var(--ink);
   border-radius: 999px;
   overflow: hidden;
 }
 .bar-fill {
   display: block;
   height: 100%;
-  background: var(--accent);
+  background: var(--lemon);
   border-radius: 999px;
   transition: width 0.3s ease;
 }
@@ -73,9 +73,9 @@
   box-shadow: 3px 3px 0 rgba(56, 39, 30, 0.12);
   transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.12s ease;
 }
-.option-btn:hover { background: var(--tint-accent); }
+.option-btn:hover { background: var(--tint-lemon); }
 .option-btn:active { transform: translate(2px, 2px); box-shadow: 0 0 0 rgba(0,0,0,0); }
-.option-btn.is-chosen { background: var(--tint-accent); border-color: var(--accent-deep); }
+.option-btn.is-chosen { background: var(--lemon); border-color: var(--ink); }
 
 .quiz-back {
   margin-top: 1.4rem;
@@ -134,7 +134,7 @@
   width: 14px;
   height: 14px;
   border-radius: 50%;
-  background: var(--accent);
+  background: var(--glacier);
   animation: dot-pulse 0.9s infinite ease-in-out;
 }
 .loading-dots span:nth-child(2) { animation-delay: 0.15s; }
@@ -169,15 +169,15 @@
 .result-desc { color: var(--ink); max-width: 36rem; }
 
 .tie-note {
-  background: var(--tint-leaf);
-  border: 1.5px solid var(--leaf);
+  background: var(--tint-glacier);
+  border: 1.5px solid var(--ink);
   color: var(--ink);
   border-radius: var(--radius-sm);
   padding: 0.9rem 1.1rem;
   margin: 0 0 1.5rem;
   font-size: 0.95rem;
 }
-.tie-note strong { color: var(--leaf); }
+.tie-note strong { color: var(--ink); }
 
 .tips-title { font-size: 1.25rem; margin: 1.6rem 0 0.9rem; }
 .tips-list {
@@ -201,7 +201,7 @@
   flex: none;
   width: 20px;
   height: 20px;
-  color: var(--leaf);
+  color: var(--accent-deep);
   margin-top: 0.15rem;
 }
 
@@ -223,8 +223,8 @@
   color: var(--ink-soft);
   font-variant-numeric: tabular-nums;
 }
-.score-visual .bar-fill { background: var(--accent); }
-.score-auditori .bar-fill { background: var(--leaf); }
+.score-visual .bar-fill { background: var(--lemon); }
+.score-auditori .bar-fill { background: var(--glacier); }
 .score-kinestetik .bar-fill { background: var(--ink); }
 
 .result-actions {
@@ -237,9 +237,9 @@
   margin: 0.6rem 0 0;
   font-size: 0.9rem;
   font-weight: 600;
-  color: var(--leaf);
+  color: var(--accent-deep);
 }
-.copy-feedback.is-error { color: var(--accent-deep); }
+.copy-feedback.is-error { color: var(--ink); font-weight: 700; }
 
 .result-home {
   margin-top: 1.4rem;
