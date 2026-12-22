@@ -22,8 +22,7 @@ Arah: hangat dan playful untuk siswa SMA dan mahasiswa. Bahasa visualnya alat tu
 **Motif identitas**
 
 1. Outline stiker: border tinta 2px plus bayangan offset solid yang "tertindih" saat ditekan. Dipakai di tombol utama, chip gaya belajar, dan badge hasil.
-2. Garis bawah coretan (SVG squiggle) di kata kunci heading.
-3. Garis putus-putus seperti buku tulis pada langkah cara kerja.
+2. Garis putus-putus seperti buku tulis pada langkah cara kerja.
 
 **Keputusan yang sengaja tidak diambil**
 
