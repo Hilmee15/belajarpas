@@ -13,7 +13,7 @@
   --radius-sm: 12px;
   --radius: 16px;
   --radius-lg: 22px;
-  --font-display: "Fraunces", Georgia, serif;
+  --font-display: "Baloo 2", "Arial Rounded MT Bold", ui-rounded, "Segoe UI", sans-serif;
   --font-body: "Plus Jakarta Sans", "Segoe UI", sans-serif;
   --shadow-sticker: 5px 6px 0 rgba(56, 39, 30, 0.14);
 }
@@ -40,7 +40,7 @@ main { flex: 1; }
 h1, h2, h3 {
   font-family: var(--font-display);
   font-weight: 700;
-  line-height: 1.18;
+  line-height: 1.22;
   margin: 0 0 0.6em;
 }
 
@@ -162,14 +162,22 @@ img, svg { max-width: 100%; }
   color: var(--ink-soft);
 }
 
-/* Squiggle underline: hand-drawn accent under key words */
-.squiggle { position: relative; white-space: nowrap; }
+/* Squiggle underline: hand-drawn accent under key words.
+   Inline-block + padding reserves real space under the word so the
+   squiggle never strikes the next line's ascenders. */
+.squiggle {
+  position: relative;
+  white-space: nowrap;
+  display: inline-block;
+  padding-bottom: 0.24em;
+  margin-bottom: -0.1em;
+}
 .squiggle svg {
   position: absolute;
   left: 0;
-  bottom: -0.24em;
+  bottom: 0.01em;
   width: 100%;
-  height: 0.2em;
+  height: 0.17em;
   color: var(--accent);
   pointer-events: none;
 }

@@ -43,4 +43,4 @@ Lead sengaja dikirim setelah validasi lolos, bukan saat tombol diklik, supaya ev
 
 **Catatan desain**
 
-Latar krem hangat, aksen oranye, hijau tua sekunder. Heading pakai Fraunces, body pakai Plus Jakarta Sans (huruf karya desainer Indonesia untuk produk Indonesia). Detail lengkap dan alasannya ada di [DESIGN.md](DESIGN.md).
+Latar krem hangat, aksen oranye, hijau tua sekunder. Heading pakai Baloo 2 (sans-serif bulat yang mengikuti motif stiker), body pakai Plus Jakarta Sans (huruf karya desainer Indonesia untuk produk Indonesia). Detail lengkap dan alasannya ada di [DESIGN.md](DESIGN.md).

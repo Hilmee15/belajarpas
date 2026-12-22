@@ -16,8 +16,8 @@ Arah: hangat dan playful untuk siswa SMA dan mahasiswa. Bahasa visualnya alat tu
 
 **Tipografi dan alasannya**
 
-- Fraunces untuk heading: serif hangat dengan karakter buku pelajaran lama, cocok dengan tema "belajar".
-- Plus Jakarta Sans untuk body: karya desainer Indonesia untuk produk Indonesia, dan tetap terbaca enak di layar kecil.
+- Baloo 2 untuk heading: sans-serif bulat yang hangat, ujung hurufnya membulat mengikuti motif stiker di tombol dan chip, jadi identitas playful-nya tetap kuat tanpa serif.
+- Plus Jakarta Sans untuk body: karya desainer Indonesia untuk produk Indonesia, dan tetap terbaca enak di layar kecil. Hierarki antara heading dan body dijaga lewat kontras ketebalan (800 vs 400-500), bukan beda keluarga huruf.
 
 **Motif identitas**
 
