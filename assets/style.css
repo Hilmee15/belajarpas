@@ -124,8 +124,8 @@ a { color: var(--accent-deep); }
   transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
 }
 .btn-primary {
-  background: var(--accent);
-  color: #fff;
+  background: var(--lemon);
+  color: var(--accent);
   box-shadow: 4px 4px 0 var(--ink);
 }
 .btn-primary:hover { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--ink); }
